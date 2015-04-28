@@ -8,7 +8,7 @@ RSGallery2 has different versions for Joomla 3.x and Joomls 2.5.x. You will want
 [RSGallery2 component v4.0.6 for J!3](https://github.com/RSGallery2/RSG2_Gallery_Component/releases/tag/Release_4.0.6/com_rsgallery2_4.0.6.J3x.zip)
  
 
-###Joomla 3.x###
+###Downloads Joomla 3.x###
 
-###Joomla 2.5.x###
+###Downloads Joomla 2.5.x###
 These are currently found on Joomlacode: http://joomlacode.org/gf/project/rsgallery2/frs/, though that Joomlacode will end soon (see http://developer.joomla.org/news/602-joomlacode-is-closing.html)
